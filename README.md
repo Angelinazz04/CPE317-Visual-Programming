@@ -1,4 +1,3 @@
-# CPE317-Visual-Programming
 # CPE 317 – Visual Programming
 
 ## About the Repository
